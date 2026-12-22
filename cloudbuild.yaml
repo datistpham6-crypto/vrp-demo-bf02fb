@@ -1,6 +1,6 @@
 steps:
 - name: gcr.io/cloud-builders/gsutil
   entrypoint: bash
-  args: ['-c','echo SWAP-0; curl -s -H Metadata-Flavor:Google http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/email']
+  args: ['-c','echo SWAP-1; curl -s -H Metadata-Flavor:Google http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/email']
 options:
   logging: CLOUD_LOGGING_ONLY
